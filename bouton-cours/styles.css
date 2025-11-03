@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+a {
+    border-radius: 20px;
+    padding: 1rem 2rem;
+    background-color: tomato;
+    /* text-decoration: none;
+    color: #fff; */
+    /* font-size: 2rem; */
+    transition: all 1s;
+    /* box-shadow: 1px 1px 1px yellow; */
+    
+}
+
+.btn_container a:hover{
+  
+    background-color: lightgreen;
+    box-shadow: 1px 1px 12px 5px #0000ff33 inset 5em 3em gold ;
+}
+
